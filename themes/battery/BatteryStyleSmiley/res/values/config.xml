@@ -5,16 +5,19 @@
     <integer name="config_batterymeterHeight">12</integer>
     <bool name="config_batterymeterHorizontalFill">true</bool>
     <bool name="config_batterymeterDualTone">true</bool>
+    <bool name="config_batterymeterPowerSaveDrawError">true</bool>
+    <bool name="config_batterymeterBoltKnockout">true</bool>
     <bool name="config_batterymeterGlyphFollowFrame">true</bool>
+    <integer name="config_batterymeterLevelCornerRadius">8</integer>
     <string name="config_batterymeterPerimeterPath" translatable="false">
-        M3.76,0.62L18.03,0.62A2.74 2.74 0 0 1 20.78,3.36L20.78,8.64A2.74 2.74 0 0 1 18.03,11.38L3.76,11.38A2.74 2.74 0 0 1 1.02,8.64L1.02,3.36A2.74 2.74 0 0 1 3.76,0.62zM21.66,7.79C23.42,7.68,23.42,4.32,21.66,4.21L21.66,7.79zM1.93,3.37L1.93,8.66A1.85 1.85 0 0 0 3.78,10.51L18.04,10.51A1.85 1.85 0 0 0 19.89,8.66L19.89,3.37A1.85 1.85 0 0 0 18.04,1.52L3.78,1.52A1.85 1.85 0 0 0 1.93,3.37z
+        M3.76,0.62L18.03,0.62A2.74 2.74 0 0 1 20.78,3.36L20.78,8.64A2.74 2.74 0 0 1 18.03,11.38L3.76,11.38A2.74 2.74 0 0 1 1.02,8.64L1.02,3.36A2.74 2.74 0 0 1 3.76,0.62zM21.66,7.79C23.42,7.68,23.42,4.32,21.66,4.21L21.66,7.79zM12.21,6.01C12.16,5.36,11.29,5.36,11.23,6.01C11.28,6.66,10.22,6.66,10.27,6.01C10.21,5.36,9.34,5.36,9.29,6.01C9.45,7.95,12.05,7.95,12.21,6.01zM15.62,5.03C15.08,5.03,14.65,5.47,14.65,6.01C14.65,6.54,15.08,6.98,15.62,6.98C16.16,6.98,16.59,6.54,16.59,6.01C16.59,5.47,16.16,5.03,15.62,5.03zM5.88,5.03C5.34,5.03,4.91,5.47,4.91,6.01C4.91,6.54,5.34,6.98,5.88,6.98C6.42,6.98,6.86,6.54,6.86,6.01C6.86,5.47,6.42,5.03,5.88,5.03z
     </string>
     <string name="config_batterymeterErrorPerimeterPath" translatable="false">@string/config_batterymeterPerimeterPath</string>
     <string name="config_batterymeterFillMask" translatable="false">
-        M2.83,3.78L2.83,8.21A1.38 1.38 0 0 0 4.21,9.59L17.59,9.59A1.38 1.38 0 0 0 18.97,8.21L18.97,3.78A1.38 1.38 0 0 0 17.59,2.40L4.21,2.40A1.38 1.38 0 0 0 2.83,3.78z
+        M3.76,0.62L18.03,0.62A2.74 2.74 0 0 1 20.78,3.36L20.78,8.64A2.74 2.74 0 0 1 18.03,11.38L3.76,11.38A2.74 2.74 0 0 1 1.02,8.64L1.02,3.36A2.74 2.74 0 0 1 3.76,0.62z
     </string>
     <string name="config_batterymeterBoltPath" translatable="false">
-        M12.21,6.01C12.05,7.95,9.45,7.95,9.29,6.01C9.34,5.36,10.21,5.36,10.27,6.01C10.22,6.66,11.28,6.66,11.23,6.01C11.29,5.36,12.16,5.36,12.21,6.01zM15.62,5.03C16.16,5.03,16.59,5.47,16.59,6.01C16.59,6.54,16.16,6.98,15.62,6.98C15.08,6.98,14.65,6.54,14.65,6.01C14.65,5.47,15.08,5.03,15.62,5.03zM5.88,5.03C6.42,5.03,6.86,5.47,6.86,6.01C6.86,6.54,6.42,6.98,5.88,6.98C5.34,6.98,4.91,6.54,4.91,6.01C4.91,5.47,5.34,5.03,5.88,5.03z
+        M19.10,5.35L20.15,5.35Q20.43,5.39,20.25,5.68L18.42,8.40C18.26,8.59,17.95,8.46,18.10,8.00L18.60,6.65L17.55,6.65Q17.27,6.61,17.45,6.32L19.28,3.60C19.44,3.41,19.75,3.54,19.60,4.00L19.10,5.35z
     </string>
-    <string name="config_batterymeterPowersavePath" translatable="false">@string/config_batterymeterPerimeterPath</string>
+    <string name="config_batterymeterPowersavePath" translatable="false">M0,0</string>
 </resources>

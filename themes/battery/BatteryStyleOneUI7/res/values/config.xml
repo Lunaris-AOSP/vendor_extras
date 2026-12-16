@@ -5,7 +5,7 @@
     <integer name="config_batterymeterHeight">12</integer>
     <bool name="config_batterymeterHorizontalFill">true</bool>
     <bool name="config_batterymeterDualTone">true</bool>
-    <integer name="config_batterymeterLevelCornerRadius">3</integer>
+    <integer name="config_batterymeterLevelCornerRadius">100</integer>
     <integer name="config_batterymeterCriticalLevel">15</integer>
     <integer name="config_batterymeterTextStyle">3</integer>
     <bool name="config_batterymeterBoltKnockout">true</bool>
