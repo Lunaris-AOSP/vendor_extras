@@ -165,12 +165,6 @@ PRODUCT_PACKAGES += \
     SwitchSmile \
     NOSAtmosphereEffect
 
-ifeq ($(TARGET_CUSTOM_UDFPS),true)
-    PRODUCT_PACKAGES += \
-        UdfpsIcons \
-        UdfpsAnimations
-endif
-
 # QS
 PRODUCT_PACKAGES += \
     QSMedia
